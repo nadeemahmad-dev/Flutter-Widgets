@@ -1,3 +1,7 @@
+# Flutter-Widgets
+
+Basic Flutter Widgets with Examples. These Widgets are in the lib folder.
+
 # stack1
 
 A new Flutter project.
